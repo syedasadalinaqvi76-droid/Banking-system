@@ -1,0 +1,17 @@
+﻿<Window x:Class="finalproject.WithdrawWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        Title="Withdraw" Height="250" Width="420" WindowStartupLocation="CenterOwner" Background="#FF0B0B0B">
+    <Grid>
+        <Border CornerRadius="10" Background="#FF0F0F0F" Padding="20" Width="360" Height="160" HorizontalAlignment="Center" VerticalAlignment="Center">
+            <StackPanel Spacing="8">
+                <TextBlock Text="Withdraw Amount" Foreground="#FFBFBFBF" />
+                <TextBox x:Name="txtAmount" Height="30" Background="#FF1B1B1B" Foreground="#FFEFEFEF" BorderBrush="#FF2A2A2A" />
+                <StackPanel Orientation="Horizontal" HorizontalAlignment="Center" Margin="0,10,0,0" Spacing="10">
+                    <Button x:Name="btnWithdraw" Content="Withdraw" Width="120" Height="34" Background="#FFFF5C5C" Foreground="Black" Click="btnWithdraw_Click" />
+                    <Button x:Name="btnCancel" Content="Cancel" Width="120" Height="34" Background="#FF2D2D2D" Foreground="#FF00FF66" Click="btnCancel_Click" />
+                </StackPanel>
+            </StackPanel>
+        </Border>
+    </Grid>
+</Window>

@@ -1,0 +1,29 @@
+<Window x:Class="finalproject.RegisterWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        Title="Register" Height="420" Width="520" WindowStartupLocation="CenterScreen" Background="{StaticResource WindowGradient}">
+    <Grid>
+        <Border CornerRadius="12" Background="{StaticResource PanelBackground}" Padding="20" Width="440" Height="340" HorizontalAlignment="Center" VerticalAlignment="Center">
+            <StackPanel HorizontalAlignment="Center" VerticalAlignment="Center" Width="360">
+                <TextBlock Text="Register - Meezan Bank" Style="{StaticResource HeadingText}" Margin="0,4,0,12" />
+
+                <TextBlock Text="Username" Foreground="{StaticResource MutedText}" Margin="0,0,0,4" />
+                <TextBox x:Name="txtUsername" Margin="0,0,0,8" />
+
+                <TextBlock Text="Email" Foreground="{StaticResource MutedText}" Margin="0,0,0,4" />
+                <TextBox x:Name="txtEmail" Margin="0,0,0,8" />
+
+                <TextBlock Text="Phone Number" Foreground="{StaticResource MutedText}" Margin="0,0,0,4" />
+                <TextBox x:Name="txtPhone" Margin="0,0,0,8" />
+
+                <TextBlock Text="Password" Foreground="{StaticResource MutedText}" Margin="0,0,0,4" />
+                <PasswordBox x:Name="txtPassword" Margin="0,0,0,12" />
+
+                <StackPanel Orientation="Horizontal" HorizontalAlignment="Center" Margin="0,10,0,0">
+                    <Button x:Name="btnRegister" Content="Register" Width="120" Height="34" Style="{StaticResource RoundedButton}" Click="btnRegister_Click" Margin="0,0,10,0" />
+                    <Button x:Name="btnBack" Content="Back" Width="120" Height="34" Style="{StaticResource SecondaryButton}" Click="btnBack_Click" />
+                </StackPanel>
+            </StackPanel>
+        </Border>
+    </Grid>
+</Window>

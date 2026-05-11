@@ -1,0 +1,277 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Jawad\\source\\repos\\finalproject\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Jawad\\source\\repos\\finalproject\\sql\\BankingDB.sql||{3B902123-F8A7-4915-9F01-361F908088D0}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:sql\\BankingDB.sql||{3B902123-F8A7-4915-9F01-361F908088D0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A9C3CCDD-CEA5-6E67-84ED-2FF1906B4C5E}|finalproject\\finalproject.csproj|c:\\users\\jawad\\source\\repos\\finalproject\\finalproject\\mainwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A9C3CCDD-CEA5-6E67-84ED-2FF1906B4C5E}|finalproject\\finalproject.csproj|solutionrelative:finalproject\\mainwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A9C3CCDD-CEA5-6E67-84ED-2FF1906B4C5E}|finalproject\\finalproject.csproj|c:\\users\\jawad\\source\\repos\\finalproject\\finalproject\\sendmoneywindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A9C3CCDD-CEA5-6E67-84ED-2FF1906B4C5E}|finalproject\\finalproject.csproj|solutionrelative:finalproject\\sendmoneywindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A9C3CCDD-CEA5-6E67-84ED-2FF1906B4C5E}|finalproject\\finalproject.csproj|c:\\users\\jawad\\source\\repos\\finalproject\\finalproject\\sendmoneywindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{A9C3CCDD-CEA5-6E67-84ED-2FF1906B4C5E}|finalproject\\finalproject.csproj|solutionrelative:finalproject\\sendmoneywindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A9C3CCDD-CEA5-6E67-84ED-2FF1906B4C5E}|finalproject\\finalproject.csproj|c:\\users\\jawad\\source\\repos\\finalproject\\finalproject\\profilewindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A9C3CCDD-CEA5-6E67-84ED-2FF1906B4C5E}|finalproject\\finalproject.csproj|solutionrelative:finalproject\\profilewindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A9C3CCDD-CEA5-6E67-84ED-2FF1906B4C5E}|finalproject\\finalproject.csproj|c:\\users\\jawad\\source\\repos\\finalproject\\finalproject\\withdrawwindow.xaml||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{A9C3CCDD-CEA5-6E67-84ED-2FF1906B4C5E}|finalproject\\finalproject.csproj|solutionrelative:finalproject\\withdrawwindow.xaml||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A9C3CCDD-CEA5-6E67-84ED-2FF1906B4C5E}|finalproject\\finalproject.csproj|c:\\users\\jawad\\source\\repos\\finalproject\\finalproject\\transactionhistory.xaml||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{A9C3CCDD-CEA5-6E67-84ED-2FF1906B4C5E}|finalproject\\finalproject.csproj|solutionrelative:finalproject\\transactionhistory.xaml||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A9C3CCDD-CEA5-6E67-84ED-2FF1906B4C5E}|finalproject\\finalproject.csproj|c:\\users\\jawad\\source\\repos\\finalproject\\finalproject\\registerwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A9C3CCDD-CEA5-6E67-84ED-2FF1906B4C5E}|finalproject\\finalproject.csproj|solutionrelative:finalproject\\registerwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A9C3CCDD-CEA5-6E67-84ED-2FF1906B4C5E}|finalproject\\finalproject.csproj|c:\\users\\jawad\\source\\repos\\finalproject\\finalproject\\app.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{A9C3CCDD-CEA5-6E67-84ED-2FF1906B4C5E}|finalproject\\finalproject.csproj|solutionrelative:finalproject\\app.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A9C3CCDD-CEA5-6E67-84ED-2FF1906B4C5E}|finalproject\\finalproject.csproj|c:\\users\\jawad\\source\\repos\\finalproject\\finalproject\\dashboard.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A9C3CCDD-CEA5-6E67-84ED-2FF1906B4C5E}|finalproject\\finalproject.csproj|solutionrelative:finalproject\\dashboard.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A9C3CCDD-CEA5-6E67-84ED-2FF1906B4C5E}|finalproject\\finalproject.csproj|c:\\users\\jawad\\source\\repos\\finalproject\\finalproject\\depositwindow.xaml||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{A9C3CCDD-CEA5-6E67-84ED-2FF1906B4C5E}|finalproject\\finalproject.csproj|solutionrelative:finalproject\\depositwindow.xaml||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A9C3CCDD-CEA5-6E67-84ED-2FF1906B4C5E}|finalproject\\finalproject.csproj|c:\\users\\jawad\\source\\repos\\finalproject\\finalproject\\dashboard.xaml||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{A9C3CCDD-CEA5-6E67-84ED-2FF1906B4C5E}|finalproject\\finalproject.csproj|solutionrelative:finalproject\\dashboard.xaml||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A9C3CCDD-CEA5-6E67-84ED-2FF1906B4C5E}|finalproject\\finalproject.csproj|c:\\users\\jawad\\source\\repos\\finalproject\\finalproject\\registerwindow.xaml||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{A9C3CCDD-CEA5-6E67-84ED-2FF1906B4C5E}|finalproject\\finalproject.csproj|solutionrelative:finalproject\\registerwindow.xaml||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A9C3CCDD-CEA5-6E67-84ED-2FF1906B4C5E}|finalproject\\finalproject.csproj|c:\\users\\jawad\\source\\repos\\finalproject\\finalproject\\depositwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A9C3CCDD-CEA5-6E67-84ED-2FF1906B4C5E}|finalproject\\finalproject.csproj|solutionrelative:finalproject\\depositwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A9C3CCDD-CEA5-6E67-84ED-2FF1906B4C5E}|finalproject\\finalproject.csproj|c:\\users\\jawad\\source\\repos\\finalproject\\finalproject\\mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{A9C3CCDD-CEA5-6E67-84ED-2FF1906B4C5E}|finalproject\\finalproject.csproj|solutionrelative:finalproject\\mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A9C3CCDD-CEA5-6E67-84ED-2FF1906B4C5E}|finalproject\\finalproject.csproj|c:\\users\\jawad\\source\\repos\\finalproject\\finalproject\\profilewindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{A9C3CCDD-CEA5-6E67-84ED-2FF1906B4C5E}|finalproject\\finalproject.csproj|solutionrelative:finalproject\\profilewindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "BankingDB.sql",
+              "DocumentMoniker": "C:\\Users\\Jawad\\source\\repos\\finalproject\\sql\\BankingDB.sql",
+              "RelativeDocumentMoniker": "sql\\BankingDB.sql",
+              "ToolTip": "C:\\Users\\Jawad\\source\\repos\\finalproject\\sql\\BankingDB.sql",
+              "RelativeToolTip": "sql\\BankingDB.sql",
+              "ViewState": "AgIAABEAAAAAMzMzMzMhwBYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000826|",
+              "WhenOpened": "2026-04-17T08:07:22.411Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "RegisterWindow.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\Jawad\\source\\repos\\finalproject\\finalproject\\RegisterWindow.xaml.cs",
+              "RelativeDocumentMoniker": "finalproject\\RegisterWindow.xaml.cs",
+              "ToolTip": "C:\\Users\\Jawad\\source\\repos\\finalproject\\finalproject\\RegisterWindow.xaml.cs",
+              "RelativeToolTip": "finalproject\\RegisterWindow.xaml.cs",
+              "ViewState": "AgIAACcAAAAANDMzMzPzvzwAAACWAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-17T08:06:01.6Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "SendMoneyWindow.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\Jawad\\source\\repos\\finalproject\\finalproject\\SendMoneyWindow.xaml.cs",
+              "RelativeDocumentMoniker": "finalproject\\SendMoneyWindow.xaml.cs",
+              "ToolTip": "C:\\Users\\Jawad\\source\\repos\\finalproject\\finalproject\\SendMoneyWindow.xaml.cs",
+              "RelativeToolTip": "finalproject\\SendMoneyWindow.xaml.cs",
+              "ViewState": "AgIAADoAAAAAZ2ZmZmYSwIEAAAAZAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-17T07:56:14.128Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "SendMoneyWindow.xaml",
+              "DocumentMoniker": "C:\\Users\\Jawad\\source\\repos\\finalproject\\finalproject\\SendMoneyWindow.xaml",
+              "RelativeDocumentMoniker": "finalproject\\SendMoneyWindow.xaml",
+              "ToolTip": "C:\\Users\\Jawad\\source\\repos\\finalproject\\finalproject\\SendMoneyWindow.xaml",
+              "RelativeToolTip": "finalproject\\SendMoneyWindow.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-04-17T07:55:53.927Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "ProfileWindow.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\Jawad\\source\\repos\\finalproject\\finalproject\\ProfileWindow.xaml.cs",
+              "RelativeDocumentMoniker": "finalproject\\ProfileWindow.xaml.cs",
+              "ToolTip": "C:\\Users\\Jawad\\source\\repos\\finalproject\\finalproject\\ProfileWindow.xaml.cs",
+              "RelativeToolTip": "finalproject\\ProfileWindow.xaml.cs",
+              "ViewState": "AgIAACQAAABAMzMzMzMwwD4AAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-17T07:55:44.871Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "TransactionHistory.xaml",
+              "DocumentMoniker": "C:\\Users\\Jawad\\source\\repos\\finalproject\\finalproject\\TransactionHistory.xaml",
+              "RelativeDocumentMoniker": "finalproject\\TransactionHistory.xaml",
+              "ToolTip": "C:\\Users\\Jawad\\source\\repos\\finalproject\\finalproject\\TransactionHistory.xaml",
+              "RelativeToolTip": "finalproject\\TransactionHistory.xaml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-04-17T07:56:29.345Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "WithdrawWindow.xaml",
+              "DocumentMoniker": "C:\\Users\\Jawad\\source\\repos\\finalproject\\finalproject\\WithdrawWindow.xaml",
+              "RelativeDocumentMoniker": "finalproject\\WithdrawWindow.xaml",
+              "ToolTip": "C:\\Users\\Jawad\\source\\repos\\finalproject\\finalproject\\WithdrawWindow.xaml",
+              "RelativeToolTip": "finalproject\\WithdrawWindow.xaml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-04-17T07:56:44.002Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "ProfileWindow.xaml",
+              "DocumentMoniker": "C:\\Users\\Jawad\\source\\repos\\finalproject\\finalproject\\ProfileWindow.xaml",
+              "RelativeDocumentMoniker": "finalproject\\ProfileWindow.xaml",
+              "ToolTip": "C:\\Users\\Jawad\\source\\repos\\finalproject\\finalproject\\ProfileWindow.xaml",
+              "RelativeToolTip": "finalproject\\ProfileWindow.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-04-17T07:55:35.259Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "MainWindow.xaml",
+              "DocumentMoniker": "C:\\Users\\Jawad\\source\\repos\\finalproject\\finalproject\\MainWindow.xaml",
+              "RelativeDocumentMoniker": "finalproject\\MainWindow.xaml",
+              "ToolTip": "C:\\Users\\Jawad\\source\\repos\\finalproject\\finalproject\\MainWindow.xaml",
+              "RelativeToolTip": "finalproject\\MainWindow.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-04-17T07:45:08.686Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "MainWindow.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\Jawad\\source\\repos\\finalproject\\finalproject\\MainWindow.xaml.cs",
+              "RelativeDocumentMoniker": "finalproject\\MainWindow.xaml.cs",
+              "ToolTip": "C:\\Users\\Jawad\\source\\repos\\finalproject\\finalproject\\MainWindow.xaml.cs",
+              "RelativeToolTip": "finalproject\\MainWindow.xaml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAVAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-16T13:29:13.727Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "DepositWindow.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\Jawad\\source\\repos\\finalproject\\finalproject\\DepositWindow.xaml.cs",
+              "RelativeDocumentMoniker": "finalproject\\DepositWindow.xaml.cs",
+              "ToolTip": "C:\\Users\\Jawad\\source\\repos\\finalproject\\finalproject\\DepositWindow.xaml.cs",
+              "RelativeToolTip": "finalproject\\DepositWindow.xaml.cs",
+              "ViewState": "AgIAADEAAAAAZ2ZmZmYSwAgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-15T11:58:26.783Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "RegisterWindow.xaml",
+              "DocumentMoniker": "C:\\Users\\Jawad\\source\\repos\\finalproject\\finalproject\\RegisterWindow.xaml",
+              "RelativeDocumentMoniker": "finalproject\\RegisterWindow.xaml",
+              "ToolTip": "C:\\Users\\Jawad\\source\\repos\\finalproject\\finalproject\\RegisterWindow.xaml",
+              "RelativeToolTip": "finalproject\\RegisterWindow.xaml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAB0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-04-17T07:45:43.471Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "Dashboard.xaml",
+              "DocumentMoniker": "C:\\Users\\Jawad\\source\\repos\\finalproject\\finalproject\\Dashboard.xaml",
+              "RelativeDocumentMoniker": "finalproject\\Dashboard.xaml",
+              "ToolTip": "C:\\Users\\Jawad\\source\\repos\\finalproject\\finalproject\\Dashboard.xaml",
+              "RelativeToolTip": "finalproject\\Dashboard.xaml",
+              "ViewState": "AgIAABYAAAAAAAAAAAAtwDEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-04-17T07:45:27.561Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "DepositWindow.xaml",
+              "DocumentMoniker": "C:\\Users\\Jawad\\source\\repos\\finalproject\\finalproject\\DepositWindow.xaml",
+              "RelativeDocumentMoniker": "finalproject\\DepositWindow.xaml",
+              "ToolTip": "C:\\Users\\Jawad\\source\\repos\\finalproject\\finalproject\\DepositWindow.xaml",
+              "RelativeToolTip": "finalproject\\DepositWindow.xaml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-04-17T07:45:56.073Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "Dashboard.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\Jawad\\source\\repos\\finalproject\\finalproject\\Dashboard.xaml.cs",
+              "RelativeDocumentMoniker": "finalproject\\Dashboard.xaml.cs",
+              "ToolTip": "C:\\Users\\Jawad\\source\\repos\\finalproject\\finalproject\\Dashboard.xaml.cs",
+              "RelativeToolTip": "finalproject\\Dashboard.xaml.cs",
+              "ViewState": "AgIAAHAAAACAZmZmZmY1wIEAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-16T12:53:01.772Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "App.xaml",
+              "DocumentMoniker": "C:\\Users\\Jawad\\source\\repos\\finalproject\\finalproject\\App.xaml",
+              "RelativeDocumentMoniker": "finalproject\\App.xaml",
+              "ToolTip": "C:\\Users\\Jawad\\source\\repos\\finalproject\\finalproject\\App.xaml",
+              "RelativeToolTip": "finalproject\\App.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-04-16T12:52:29.146Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

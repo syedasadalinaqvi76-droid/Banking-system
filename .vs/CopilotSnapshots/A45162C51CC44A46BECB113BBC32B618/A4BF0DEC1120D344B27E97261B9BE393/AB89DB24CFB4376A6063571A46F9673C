@@ -1,0 +1,130 @@
+﻿using System;
+using Microsoft.Data.SqlClient;
+using System.Data;
+using System.Windows;
+
+namespace finalproject
+{
+    public partial class WithdrawWindow : Window
+    {
+        private const string ConnectionString = @"Data Source=DESKTOP-737O265\SQLEXPRESS03;Initial Catalog=BankingDB;Integrated Security=True;Persist Security Info=False;Pooling=False;MultipleActiveResultSets=False;Encrypt=False;TrustServerCertificate=True;Application Name=""SQL Server Management Studio"";Command Timeout=0";
+        public event Action? TransactionCompleted;
+
+        public WithdrawWindow()
+        {
+            InitializeComponent();
+        }
+
+        private void btnCancel_Click(object sender, RoutedEventArgs e)
+        {
+            this.Close();
+        }
+
+        private void btnWithdraw_Click(object sender, RoutedEventArgs e)
+        {
+            if (string.IsNullOrEmpty(txtAmount.Text.Trim()))
+            {
+                MessageBox.Show("Please enter amount.", "Validation", MessageBoxButton.OK, MessageBoxImage.Warning);
+                return;
+            }
+
+            if (!decimal.TryParse(txtAmount.Text.Trim(), out decimal amount) || amount <= 0)
+            {
+                MessageBox.Show("Enter a valid positive number.", "Validation", MessageBoxButton.OK, MessageBoxImage.Warning);
+                return;
+            }
+
+            try
+            {
+                using (SqlConnection conn = new SqlConnection(ConnectionString))
+                {
+                    conn.Open();
+
+                    // Use a serializable transaction to prevent race conditions on balance checks/updates
+                    using (SqlTransaction tran = conn.BeginTransaction(IsolationLevel.Serializable))
+                    {
+                        try
+                        {
+                            using (SqlCommand cmd = new SqlCommand("SELECT Balance FROM Users WHERE Username=@username", conn, tran))
+                            {
+                                cmd.Parameters.AddWithValue("@username", Session.Username);
+                                object val = cmd.ExecuteScalar();
+                                decimal balance = 0;
+                                if (val != null && decimal.TryParse(val.ToString(), out balance))
+                                {
+                                    if (balance < amount)
+                                    {
+                                        MessageBox.Show("Insufficient balance.", "Error", MessageBoxButton.OK, MessageBoxImage.Warning);
+                                        return;
+                                    }
+                                }
+                                else
+                                {
+                                    MessageBox.Show("User not found.", "Error", MessageBoxButton.OK, MessageBoxImage.Error);
+                                    return;
+                                }
+                            }
+
+                            using (SqlCommand ucmd = conn.CreateCommand())
+                            {
+                                ucmd.Transaction = tran;
+                                ucmd.CommandText = "UPDATE Users SET Balance = Balance - @amt WHERE Username=@username";
+
+                                var amtParam = new SqlParameter("@amt", SqlDbType.Decimal)
+                                {
+                                    Precision = 18,
+                                    Scale = 2,
+                                    Value = amount
+                                };
+                                ucmd.Parameters.Add(amtParam);
+                                ucmd.Parameters.AddWithValue("@username", Session.Username);
+
+                                int rows = ucmd.ExecuteNonQuery();
+
+                                if (rows > 0)
+                                {
+                                    using (SqlCommand tcmd = conn.CreateCommand())
+                                    {
+                                        tcmd.Transaction = tran;
+                                        tcmd.CommandText = "INSERT INTO Transactions (Username, Type, Amount) VALUES (@username, @type, @amount)";
+                                        tcmd.Parameters.AddWithValue("@username", Session.Username);
+                                        tcmd.Parameters.AddWithValue("@type", "Withdraw");
+
+                                        var amountParam = new SqlParameter("@amount", SqlDbType.Decimal)
+                                        {
+                                            Precision = 18,
+                                            Scale = 2,
+                                            Value = amount
+                                        };
+                                        tcmd.Parameters.Add(amountParam);
+                                        tcmd.ExecuteNonQuery();
+                                    }
+
+                                    tran.Commit();
+
+                                    MessageBox.Show("Withdrawal successful.", "Success", MessageBoxButton.OK, MessageBoxImage.Information);
+                                    TransactionCompleted?.Invoke();
+                                    this.Close();
+                                }
+                                else
+                                {
+                                    tran.Rollback();
+                                    MessageBox.Show("Failed to withdraw.", "Error", MessageBoxButton.OK, MessageBoxImage.Error);
+                                }
+                            }
+                        }
+                        catch
+                        {
+                            try { tran.Rollback(); } catch { }
+                            throw;
+                        }
+                    }
+                }
+            }
+            catch (Exception ex)
+            {
+                MessageBox.Show($"Error during withdrawal: {ex.Message}", "Error", MessageBoxButton.OK, MessageBoxImage.Error);
+            }
+        }
+    }
+}

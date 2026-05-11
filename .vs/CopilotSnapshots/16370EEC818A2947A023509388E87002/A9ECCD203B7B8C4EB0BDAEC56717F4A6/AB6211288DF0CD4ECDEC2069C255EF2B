@@ -1,0 +1,17 @@
+﻿<Window x:Class="finalproject.TransactionHistory"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        Title="Transaction History" Height="500" Width="700" WindowStartupLocation="CenterOwner" Background="#FF0B0B0B">
+    <Grid>
+        <Border CornerRadius="10" Background="#FF0F0F0F" Padding="12" Margin="12">
+            <DataGrid x:Name="dgTransactions" AutoGenerateColumns="False" IsReadOnly="True" CanUserAddRows="False" RowBackground="#FF111111" AlternatingRowBackground="#FF0D0D0D" Foreground="#FFEFEFEF">
+                <DataGrid.Columns>
+                    <DataGridTextColumn Header="TransactionId" Binding="{Binding TransactionId}" Width="*" />
+                    <DataGridTextColumn Header="Type" Binding="{Binding Type}" Width="*" />
+                    <DataGridTextColumn Header="Amount" Binding="{Binding Amount, StringFormat=C2}" Width="*" />
+                    <DataGridTextColumn Header="Date" Binding="{Binding Date, StringFormat=G}" Width="*" />
+                </DataGrid.Columns>
+            </DataGrid>
+        </Border>
+    </Grid>
+</Window>
